@@ -15,7 +15,7 @@
     "namespace": "travellingAndExotism"
   },
   "dependencies": {
-    "@museumwnf/baroqueart-travelling-and-exotism-data": "^1.0.12",
+    "@museumwnf/baroqueart-travelling-and-exotism-data": "^1.0.13",
     "@museumwnf/viewer-core": "^2.33.0",
     "@museumwnf/viewer-i18n": "^7.1.0",
     "@museumwnf/viewer-layout": "^3.95.0",
